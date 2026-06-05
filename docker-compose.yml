@@ -1,0 +1,44 @@
+version: '3.8'
+
+services:
+  email-agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: email-ai-agent
+    ports:
+      - "${PORT:-3000}:3000"
+    volumes:
+      - ./data:/app/data              # persist SQLite DB
+      - ./mock-data:/app/mock-data    # mount mock emails
+    environment:
+      - EMAIL_SOURCE_TYPE=${EMAIL_SOURCE_TYPE:-mock}
+      - IMAP_HOST=${IMAP_HOST:-}
+      - IMAP_PORT=${IMAP_PORT:-993}
+      - IMAP_USER=${IMAP_USER:-}
+      - IMAP_PASSWORD=${IMAP_PASSWORD:-}
+      - IMAP_TLS=${IMAP_TLS:-true}
+      - AI_PROVIDER=${AI_PROVIDER:-rule-based}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - OPENAI_MODEL=${OPENAI_MODEL:-gpt-4o-mini}
+      - OLLAMA_URL=${OLLAMA_URL:-http://ollama:11434}
+      - OLLAMA_MODEL=${OLLAMA_MODEL:-llama3.2}
+      - POLL_INTERVAL_CRON=${POLL_INTERVAL_CRON:-*/2 * * * *}
+      - DB_PATH=/app/data/email-agent.sqlite
+      - DASHBOARD_REFRESH_MS=${DASHBOARD_REFRESH_MS:-5000}
+      - PORT=3000
+    restart: unless-stopped
+
+  # Optional: Ollama for local AI (only started if profile is set)
+  ollama:
+    image: ollama/ollama:latest
+    container_name: email-agent-ollama
+    profiles: ["ollama"]
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-data:/root/.ollama
+    restart: unless-stopped
+
+volumes:
+  ollama-data:

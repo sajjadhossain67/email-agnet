@@ -1,0 +1,72 @@
+[
+  {
+    "messageId": "<mock-001@example.com>",
+    "from": "john.smith@clientcorp.com",
+    "subject": "URGENT: Payment failed for Invoice #INV-2024-4521",
+    "body": "Hi Team,\n\nOur last invoice #INV-2024-4521 for $12,500 could not be processed. The charge was declined at checkout. Please resolve this immediately as our subscription will be suspended in 24 hours.\n\nThis is causing serious disruption to our operations.\n\nBest regards,\nJohn Smith\nCFO, ClientCorp",
+    "receivedAt": "2026-06-05T08:00:00Z"
+  },
+  {
+    "messageId": "<mock-002@example.com>",
+    "from": "newsletter@techdaily.io",
+    "subject": "Your weekly tech digest is ready 🚀",
+    "body": "Hi there! Here are the top 10 tech articles this week. Unsubscribe at any time. Check out our latest roundup of AI news, cloud computing updates, and developer tools...",
+    "receivedAt": "2026-06-05T09:00:00Z"
+  },
+  {
+    "messageId": "<mock-003@example.com>",
+    "from": "ops-alerts@monitoring.internal",
+    "subject": "CRITICAL: Production server down – API response time > 30s",
+    "body": "ALERT: Production API server us-east-1 is experiencing critical issues.\n\nError rate: 98%\nResponse time: >30,000ms\nAffected users: ~3,400\n\nIncident started: 2026-06-05 08:47 UTC\nOn-call engineer has been notified.\n\nThis is an automated alert from PagerDuty.",
+    "receivedAt": "2026-06-05T08:47:00Z"
+  },
+  {
+    "messageId": "<mock-004@example.com>",
+    "from": "sarah.johnson@bigclient.com",
+    "subject": "Very disappointed with your support – considering cancellation",
+    "body": "To whom it may concern,\n\nI am extremely disappointed with the level of support I have received over the last two weeks. My ticket #58392 has been open for 14 days with no resolution. This is unacceptable for an enterprise customer.\n\nIf this is not resolved by end of week, we will be terminating our $80,000/year contract and moving to a competitor.\n\nSarah Johnson\nVP Operations, BigClient Inc.",
+    "receivedAt": "2026-06-05T10:30:00Z"
+  },
+  {
+    "messageId": "<mock-005@example.com>",
+    "from": "no-reply@github.com",
+    "subject": "Your CI build passed ✅ [email-ai-agent #142]",
+    "body": "Build #142 for email-ai-agent passed successfully.\nBranch: main\nCommit: a3f8c21\nDuration: 2m 34s\n\nView build details on GitHub Actions.",
+    "receivedAt": "2026-06-05T11:00:00Z"
+  },
+  {
+    "messageId": "<mock-006@example.com>",
+    "from": "security@platform.com",
+    "subject": "Security Alert: Unauthorized login attempt detected",
+    "body": "We detected an unauthorized login attempt to your account from IP 185.220.101.15 (Tor exit node, Russia).\n\nThe attempt was blocked, but we strongly recommend you review your security settings and enable 2FA immediately.\n\nIf this was not you, please contact security@platform.com immediately.",
+    "receivedAt": "2026-06-05T11:30:00Z"
+  },
+  {
+    "messageId": "<mock-007@example.com>",
+    "from": "promo@shopify-partner.com",
+    "subject": "🎉 Summer Sale – 40% off all plans this weekend only!",
+    "body": "Don't miss out! Our biggest sale of the year is happening this weekend. Get 40% off all premium plans. Use code SUMMER40 at checkout. Offer expires Sunday midnight.",
+    "receivedAt": "2026-06-05T12:00:00Z"
+  },
+  {
+    "messageId": "<mock-008@example.com>",
+    "from": "cto@enterprise-client.com",
+    "subject": "ASAP: Need to schedule emergency meeting regarding data breach",
+    "body": "Hi,\n\nWe believe we may have experienced a data breach affecting our shared integration. I need to speak with your security team ASAP – ideally within the next 2 hours.\n\nPlease confirm availability.\n\nDr. Michael Chen\nCTO, Enterprise Client Solutions",
+    "receivedAt": "2026-06-05T13:00:00Z"
+  },
+  {
+    "messageId": "<mock-009@example.com>",
+    "from": "billing@aws.com",
+    "subject": "Your AWS bill is ready – $8,432.18 for May 2026",
+    "body": "Your monthly AWS bill for May 2026 is now available. Amount due: $8,432.18. Payment will be automatically charged to your card on file on June 10, 2026. View your detailed bill in the AWS Console.",
+    "receivedAt": "2026-06-05T14:00:00Z"
+  },
+  {
+    "messageId": "<mock-010@example.com>",
+    "from": "noreply@linkedin.com",
+    "subject": "You have 5 new connection requests",
+    "body": "You have 5 new connection requests on LinkedIn. John Doe, Jane Smith and 3 others want to connect with you. Visit LinkedIn to review these requests.",
+    "receivedAt": "2026-06-05T15:00:00Z"
+  }
+]
